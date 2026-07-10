@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "900206393753",
+    "project_id": "retake-18073",
+    "storage_bucket": "retake-18073.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900206393753:android:17bf40d2682298b2f7fb08",
+        "android_client_info": {
+          "package_name": "com.example.retake"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGQ7dLB9G9reqgJN4S90aIJx6oY6PL9a8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
